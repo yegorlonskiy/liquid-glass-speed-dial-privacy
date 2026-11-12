@@ -1,161 +1,17 @@
 <!doctype html>
-<!-- Автор: Yegor Lonskiy. Условия использования и приватности на двух языках. -->
+<!-- Yegor Lonskiy -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="author" content="Yegor Lonskiy">
-<meta name="description" content="Glass Image Lab: offline processing, privacy, free-use terms and third-party notices. English and Russian.">
-<meta name="referrer" content="no-referrer">
-<title>Glass Image Lab — Privacy &amp; Terms of Use</title>
-<style>
-/* Читаемый документ без внешних шрифтов, изображений и аналитики. */
-:root{color-scheme:light;font:17px/1.7 system-ui,sans-serif;color:#243249;background:#f5f8ff}
-*{box-sizing:border-box}body{max-width:900px;margin:36px auto;padding:0 24px 40px;overflow-wrap:anywhere}
-h1,h2,h3{line-height:1.3;color:#1d2850}h1{font-size:clamp(1.7rem,5vw,2.3rem)}h2{font-size:1.45rem;margin-top:2.2rem}h3{font-size:1.12rem;margin-top:1.7rem}
-a{color:#513bb0;text-underline-offset:3px}a:focus-visible{outline:3px solid #7355dc;outline-offset:4px;border-radius:3px}
-nav{display:flex;flex-wrap:wrap;gap:10px 22px;margin:24px 0}section{scroll-margin-top:24px}p,ul{margin:1em 0}
-.summary{padding:18px 22px;border:1px solid #c9c8ea;border-radius:14px;background:#ebeafa}.summary p{margin:0}
-.meta,footer{font-size:.88rem;color:#51617a}hr{border:0;border-top:1px solid #b6c3d9;margin:52px 0}
-.credits{padding-left:24px}.credits li{margin:10px 0}code{font-size:.9em}footer{margin-top:40px}
-@media(max-width:520px){body{padding:0 18px 28px;margin-top:24px}.summary{padding:16px}nav{gap:10px 16px}}
-@media print{:root{background:#fff;color:#111}body{max-width:none;margin:0}nav{display:none}.summary{background:none}h2,h3{break-after:avoid}}
-</style>
+<title>Glass Image Lab — Privacy & Terms of Use</title>
+<link rel="canonical" href="https://yegorlonskiy.github.io/glass-image-lab-privacy/">
+<script>location.replace('https://yegorlonskiy.github.io/glass-image-lab-privacy/' + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://yegorlonskiy.github.io/glass-image-lab-privacy/"></noscript>
 </head>
 <body>
-<main>
-<article id="en" lang="en">
-<header>
-<h1>Glass Image Lab<br>Privacy &amp; Terms of Use</h1>
-<p class="meta">I am <strong>Yegor Lonskiy</strong>, the developer of Glass Image Lab.<br>Effective date: 3 November 2026</p>
-<nav aria-label="Document navigation"><a href="#ru">Русская версия</a><a href="#privacy-en">Privacy</a><a href="#terms-en">Terms of use</a><a href="#third-party-en">Third-party notices</a></nav>
-<div class="summary"><p>I created this tool for my own needs and make it available free of charge <strong>for non-commercial use only</strong>. Image processing takes place entirely on your device. I provide the application <strong>“AS IS” and “AS AVAILABLE”</strong>, without voluntary warranties or commitments to support, maintenance or future development.</p></div>
-</header>
-<section id="privacy-en">
-<h2>1. Privacy</h2>
-<h3>Entirely local image processing</h3>
-<p>Glass Image Lab converts, resizes and compresses images locally in Microsoft Edge and other supported Chromium browsers. The extension's scripts and codec libraries are included in the installation. Built-in browser processing also runs locally. Image processing works without an internet connection.</p>
-<p>I do not operate any servers or backend for receiving, processing or storing your images or collecting extension telemetry. The extension does not send me or third parties your images, output files, filenames, image metadata, location information or usage statistics. It contains no accounts, advertising, analytics, trackers or automatic error reporting.</p>
-<h3>Local storage, permissions and deletion</h3>
-<p>The extension stores only preferences on your device: language, appearance, color palette, processing settings, settings for individual work modes and saved presets. It does not synchronize them. Selected images and results are held in the open tab's memory. Removing a file from the queue releases its temporary resources; closing the tab clears the queue. This is not a secure-erasure guarantee for copies retained by the browser, operating system or backup tools.</p>
-<p>You choose which files to open and which results to download. The extension does not request access to website content, browsing history, the clipboard or all websites, and does not replace the new tab page. Downloaded files remain on your device until you delete them. Uninstalling removes local extension data according to your browser's behavior; it does not delete downloaded files.</p>
-<h3>Metadata and output changes</h3>
-<p>Re-encoding does not preserve original EXIF or GPS metadata, original ICC profiles or HDR. Depending on format and settings, processing may change image quality, colors, dimensions, transparency or animation. Processing is not a guarantee of anonymization: information visible in the image's pixels remains visible.</p>
-<h3>External websites and voluntary donations</h3>
-<p>The optional PayPal link opens an external website only when you click it. It contains no images, filenames or queue contents. If you choose to donate, PayPal processes payment data and may provide transaction details to me as the recipient under its own terms. Donations are separate from local image processing. My avatar is bundled locally.</p>
-<p>Installing or updating through a browser store, opening this document on GitHub Pages, and visiting linked websites involve the respective providers. They may process connection or transaction data under their own policies; this is separate from the extension and does not upload your image queue. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. I have not added analytics, remote fonts or embedded third-party resources to this document.</p>
-</section>
-<section id="terms-en">
-<h2>2. Terms of use</h2>
-<h3>Important notice to you as a user</h3>
-<p>I make Glass Image Lab available only on the terms stated in this document. The provisions on permitted and prohibited uses, warranty disclaimers, liability and your obligations are conditions of my permission to use the application, not optional recommendations or merely informational notices. They are addressed directly to every person who wishes to use the application.</p>
-<p>Read these terms before deciding to use the application. By accepting them, you agree to comply with the stated restrictions, assume the risks described here and undertake the obligations stated here, including the undertaking concerning claims arising from prohibited commercial use. You cannot choose to accept only the provisions that suit you. If you do not agree with these conditions, do not install or use the application; if already installed, stop using it and uninstall it.</p>
-<h3>Free, voluntary use and permission</h3>
-<p>I created Glass Image Lab primarily for my own needs and make it available free of charge to anyone who chooses to use it on these terms. Subject to these terms, I grant you non-exclusive, royalty-free permission to install and run the supplied application on your devices solely for lawful, non-commercial image processing. Read these terms before use. If you do not accept them, do not install or use the application; if already installed, stop using it and uninstall it.</p>
-<p>Making the application available free of charge does not transfer my copyright in my original code, design or documentation to you, or grant a general right to relicense or redistribute that material. Third-party components remain subject to their own licenses. I acquire no rights to your images or outputs merely because you process them with the application.</p>
-<h3>Non-commercial use only; no participation in your business</h3>
-<p>I do not authorize commercial use of Glass Image Lab. My permission does not cover use in commercial or business activities, paid professional work, client services, paid commissions, the production or sale of goods or services, or other activities directed toward commercial advantage or monetary compensation. This restriction applies to individuals, sole traders and companies alike. If you need the application for such purposes, do not use it.</p>
-<p>I do not participate in, direct or endorse users' commercial activities, and I receive no share of their revenue, profits or transactions. Making the application available does not make me your partner, contractor, representative or service provider to your customers. You may not make promises, give warranties or assume obligations on my behalf. I undertake no responsibility for your contracts, customers, deadlines, revenue, costs or business results. Use contrary to this restriction does not constitute my consent or create service, support or compensation commitments on my part.</p>
-<p>By accepting these terms, you undertake not to bring claims or legal proceedings against me seeking compensation for commercial losses, lost profits or costs arising from your customers' claims that result from your use of the application for commercial purposes contrary to the prohibition above. This undertaking does not grant permission for commercial use.</p>
-<p>This restriction concerns the permission I grant for my own code and materials in Glass Image Lab. It does not change the separate licenses of third-party components or restrict rights granted directly by their rightsholders.</p>
-<h3>Entirely voluntary support</h3>
-<p>I do not charge for access to or use of the application and do not require a purchase, subscription or donation. Any donation is an optional expression of support, made solely at your discretion; I may never receive a single donation. Donating or not donating does not affect access to features. A donation is not payment for a product, service, warranty, priority support or future work, does not authorize commercial use, and creates no such commitment on my part.</p>
-<h3>“AS IS”; no voluntary warranties or service commitments</h3>
-<p>I provide the application and its outputs “AS IS” and “AS AVAILABLE”. I disclaim all express or implied warranties, including merchantability, fitness for a particular purpose, non-infringement, accuracy, reliability or satisfactory quality.</p>
-<p>I do not promise error-free or uninterrupted operation, compatibility with every file, format, browser or device, preservation of data or quality, or suitability of results for your intended purpose. I undertake no voluntary obligation to provide support, individual assistance, corrections, updates, maintenance, compatibility fixes or continued distribution. I may change or discontinue development and distribution.</p>
-<h3>Your decisions and precautions</h3>
-<p>You decide whether the application is suitable for your needs and are responsible for your purposes, intentions, decisions and actions, the files and settings you select, your lawful right to process the content and your subsequent use or publication of results. I do not select or approve your individual purposes or actions, and I do not undertake responsibility for them.</p>
-<p>You are responsible for preserving your source files, keeping independent backups and checking results. Before relying on exported files or replacing other files, check their dimensions, colors, transparency, quality and compatibility. The application is not a data storage, backup, recovery or verification service. I undertake no obligation to restore files or compensate losses resulting from your decision to use the application without a backup, delete or overwrite a source file, or rely on an unchecked result.</p>
-<p>You use the application voluntarily, at your own risk, and are responsible for your decisions and actions. Processing can consume substantial device resources, fail, produce unsuitable output or expose defects in the application, its components or the browser.</p>
-<h3>Limitation of liability</h3>
-<p>I disclaim liability for any loss, damage, claim or expense arising from or connected with installation, use, inability to use, output from, or discontinuation of the application. This disclaimer covers direct, indirect, incidental, special and consequential loss; loss or corruption of files or other data; changes to quality, colors or metadata; loss of profits or opportunities; interruption of work; and restoration or replacement costs, regardless of the legal basis of the claim. In particular, this disclaimer covers consequences of risks that you were warned about or knew of before starting to use the application.</p>
-<h3>Discontinuing use</h3>
-<p>Use of the application is voluntary. If you do not agree with these terms, the application does not suit your needs, or you are dissatisfied with how it works, you must stop using it and uninstall it.</p>
-</section>
-<section id="third-party-en">
-<h2>3. Third-party components and licenses</h2><p><a href="https://yegorlonskiy.github.io/liquid-glass-speed-dial-privacy/glass-image-lab/Glass-Image-Lab-third-party-sources.zip">Download the HEIF component sources and rebuild instructions</a>. This archive includes the original upstream sources, their licenses and my LGPL adapter. The library is bundled locally and can be replaced in an unpacked copy of the extension.</p>
-<p>I use third-party libraries and codecs under their own licenses. Their authorship and intellectual property rights remain with their respective authors and rightsholders. These terms do not replace those licenses or reduce the rights they grant. Their warranty disclaimers and liability provisions apply according to their own terms. Inclusion does not mean their authors endorse Glass Image Lab or undertake support or liability for the application as a whole.</p>
-<ul class="credits">
-<li><a href="https://github.com/facebook/react">React / React DOM</a> — Meta Platforms, Inc. and affiliates; MIT.</li>
-<li><a href="https://github.com/lucide-icons/lucide">Lucide</a> — Lucide Contributors; ISC. Includes Feather-derived material by Cole Bemis under MIT.</li>
-<li><a href="https://github.com/101arrowz/fflate">fflate</a> — Arjun Barrett; MIT.</li>
-<li><a href="https://github.com/mattdesl/gifenc">gifenc</a> — Matt DesLauriers; MIT.</li>
-<li><a href="https://github.com/photopea/UTIF.js">UTIF</a> — Photopea; MIT. <a href="https://github.com/nodeca/pako">pako</a> — Vitaly Puzrin and Andrei Tuputcyn; MIT.</li>
-<li><a href="https://github.com/jamsinclair/jSquash">jSquash AVIF, JXL, WebP, Resize and OxiPNG wrappers</a> — Jamie Sinclair and contributors; Apache-2.0. Underlying codecs retain their separate licenses.</li>
-<li><a href="https://github.com/AOMediaCodec/libavif">libavif</a> — Joe Drago and contributors; BSD-2-Clause for the core library, with separate notices for dependencies. <a href="https://github.com/libjxl/libjxl">libjxl</a> — the JPEG XL Project Authors; BSD-3-Clause for the core library, with separate notices for dependencies.</li>
-<li>Bundled resize/PNG components: OxiPNG — Joshua Holmer and contributors, MIT; Rust resize — PistonDevelopers and contributors, MIT; Magic Kernel — Serhii Tatarintsev, MIT; HQX component — Apache-2.0, with upstream attribution retained.</li>
-<li><a href="https://github.com/hoppergee/heic-to/tree/v1.6.7">heic-to</a> — Hopper Gee; LGPL-3.0. <a href="https://github.com/strukturag/libheif/tree/v1.23.7">libheif</a> — Struktur AG, Dirk Farin and contributors; LGPL-3.0. <a href="https://github.com/strukturag/libde265/tree/v1.0.16">libde265</a> — Struktur AG, Dirk Farin, Joachim Bauch and contributors; LGPL-3.0. Any “or later” permissions in the relevant upstream notices remain in effect.</li>
-</ul>
-<p>This is a summary of principal components, not a replacement for applicable license texts and dependency notices. Consult <code>THIRD_PARTY.md</code>, <code>licenses/</code> in the extension, and <code>public/licenses/</code> and <code>vendor-sources/</code> in the accompanying source package. Canvas and ImageDecoder implementations are supplied by your browser vendor. I grant no additional patent license through this document beyond rights actually granted by the relevant rightsholders.</p>
-</section>
-</article>
-<hr>
-<article id="ru" lang="ru">
-<header>
-<h1>Glass Image Lab<br>Конфиденциальность и условия использования</h1>
-<p class="meta">Я — <strong>Yegor Lonskiy</strong>, разработчик Glass Image Lab.<br>Дата вступления в силу: 3 ноября 2026 года</p>
-<nav aria-label="Навигация по документу"><a href="#en">English version</a><a href="#privacy-ru">Конфиденциальность</a><a href="#terms-ru">Условия использования</a><a href="#third-party-ru">Сторонние компоненты</a></nav>
-<div class="summary"><p>Я создал этот инструмент для собственных нужд и предоставляю его бесплатно <strong>только для некоммерческого использования</strong>. Изображения обрабатываются целиком на вашем устройстве. Я предоставляю приложение <strong>«как есть» и «по мере доступности»</strong>, без добровольных гарантий и обязательств по поддержке, обслуживанию и дальнейшему развитию.</p></div>
-</header>
-<section id="privacy-ru">
-<h2>1. Конфиденциальность</h2>
-<h3>Полностью локальная обработка</h3>
-<p>Glass Image Lab конвертирует, изменяет размер и сжимает изображения локально в Microsoft Edge и других поддерживаемых браузерах на Chromium. Скрипты и библиотеки кодеков расширения входят в установочный пакет. Встроенные средства обработки браузера также работают локально. Для обработки изображений подключение к интернету не требуется.</p>
-<p>У меня нет серверов или серверной системы для получения, обработки и хранения ваших изображений либо сбора телеметрии расширения. Расширение не отправляет мне или третьим лицам ваши изображения, результаты, имена файлов, метаданные, сведения о местоположении или статистику использования. В нём нет аккаунтов, рекламы, аналитики, трекеров и автоматической отправки отчётов об ошибках.</p>
-<h3>Локальное хранение, разрешения и удаление</h3>
-<p>На устройстве сохраняются только настройки: язык, оформление, палитра, параметры обработки, настройки отдельных режимов работы и сохранённые пресеты. Расширение не синхронизирует их. Выбранные изображения и результаты находятся в памяти открытой вкладки. Удаление файла из очереди освобождает временные ресурсы; закрытие вкладки очищает очередь. Это не является гарантией безвозвратного стирания копий, сохранённых браузером, операционной системой или средствами резервного копирования.</p>
-<p>Вы сами выбираете открываемые файлы и скачиваемые результаты. Расширение не запрашивает доступ к содержимому сайтов, истории браузера, буферу обмена или всем сайтам и не заменяет новую вкладку. Скачанные файлы остаются на устройстве, пока вы их не удалите. При удалении расширения его локальные данные удаляются по правилам браузера; скачанные файлы при этом не удаляются.</p>
-<h3>Метаданные и изменения результата</h3>
-<p>При перекодировании не сохраняются исходные EXIF, GPS, ICC-профили и HDR. В зависимости от формата и настроек могут измениться качество, цвета, размеры, прозрачность и анимация. Обработка не гарантирует обезличивание изображения: сведения, видимые на самой картинке, остаются видимыми.</p>
-<h3>Внешние сайты и добровольная поддержка</h3>
-<p>Необязательная ссылка PayPal открывает внешний сайт только после вашего нажатия. В ссылку не добавляются изображения, имена файлов или содержимое очереди. При добровольном переводе PayPal обрабатывает платёжные данные и может передать мне как получателю сведения о платеже по своим правилам. Это отдельное действие, не связанное с локальной обработкой изображений. Мой аватар находится внутри сборки.</p>
-<p>Установка и обновление через магазин браузера, открытие этого документа на GitHub Pages и посещение сайтов по ссылкам связаны с услугами соответствующих провайдеров. Они могут обрабатывать данные соединения или платежа по своим правилам; это не означает отправку очереди изображений расширением. См. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">политику конфиденциальности GitHub</a>. Я не добавлял в этот документ аналитику, внешние шрифты и встроенные ресурсы сторонних сайтов.</p>
-</section>
-<section id="terms-ru">
-<h2>2. Условия использования</h2>
-<h3>Важное уведомление лично вам как пользователю</h3>
-<p>Я предоставляю Glass Image Lab только на условиях, изложенных в этом документе. Положения о разрешённом и запрещённом использовании, отказах от гарантий, ответственности и ваших обязательствах — это условия моего разрешения пользоваться приложением, а не необязательные рекомендации или сообщения для сведения. Они адресованы непосредственно каждому, кто намерен пользоваться приложением.</p>
-<p>Прочитайте условия до принятия решения об использовании приложения. Принимая их, вы соглашаетесь соблюдать указанные ограничения, принимаете описанные здесь риски и берёте на себя установленные здесь обязательства, включая обязательство в отношении требований, возникающих из запрещённого коммерческого использования. Вы не можете выбрать для принятия только удобные вам положения. Если вы не согласны с этими условиями, не устанавливайте и не используйте приложение; если оно уже установлено, прекратите использование и удалите его.</p>
-<h3>Бесплатное добровольное использование и разрешение</h3>
-<p>Я создал Glass Image Lab прежде всего для собственных нужд и бесплатно предоставляю его всем, кто добровольно решит пользоваться им на этих условиях. При соблюдении условий я предоставляю вам неисключительное безвозмездное разрешение устанавливать и запускать предоставленное приложение на своих устройствах исключительно для законной некоммерческой обработки изображений. Ознакомьтесь с условиями до начала использования. Если вы не согласны, не устанавливайте и не используйте приложение; если оно уже установлено, прекратите использование и удалите его.</p>
-<p>Бесплатное предоставление приложения не передаёт вам мои авторские права на созданные мной код, оформление и документацию и не предоставляет общего разрешения менять их лицензию или распространять их. Сторонние компоненты остаются под действием собственных лицензий. Я не приобретаю прав на ваши изображения и результаты лишь потому, что вы обрабатываете их в приложении.</p>
-<h3>Только некоммерческое использование; без участия в вашем бизнесе</h3>
-<p>Я не разрешаю коммерческое использование Glass Image Lab. Моё разрешение не охватывает использование в коммерческой или предпринимательской деятельности, оплачиваемой профессиональной работе, обслуживании клиентов, выполнении платных заказов, производстве или продаже товаров и услуг либо иной деятельности, направленной на получение коммерческой выгоды или денежного вознаграждения. Ограничение одинаково относится к физическим лицам, предпринимателям и компаниям. Если приложение требуется вам для таких целей, не используйте его.</p>
-<p>Я не участвую в коммерческой деятельности пользователей, не руковожу ею, не одобряю её и не получаю доли от их выручки, прибыли или сделок. Предоставление приложения не делает меня вашим партнёром, подрядчиком, представителем или поставщиком услуг вашим клиентам. Вы не вправе давать обещания, гарантии или принимать обязательства от моего имени. Я не принимаю ответственности за ваши договоры, клиентов, сроки, доходы, расходы и результаты бизнеса. Использование вопреки этому ограничению не означает моего согласия и не создаёт с моей стороны обязательств по оказанию услуг, поддержке или возмещению потерь.</p>
-<p>Принимая эти условия, вы обязуетесь не предъявлять мне претензии, требования или иски о возмещении коммерческих потерь, упущенной выгоды или расходов по претензиям ваших клиентов, возникших вследствие вашего использования приложения в коммерческих целях вопреки указанному выше запрету. Это обязательство не предоставляет разрешения на коммерческое использование.</p>
-<p>Это ограничение относится к разрешению, которое я предоставляю на мой собственный код и материалы Glass Image Lab. Оно не меняет отдельные лицензии сторонних компонентов и не ограничивает права, предоставленные непосредственно их правообладателями.</p>
-<h3>Полностью добровольная поддержка</h3>
-<p>Я не взимаю плату за доступ к приложению или его использование и не требую покупки, подписки или пожертвования. Любой донат — необязательное выражение поддержки исключительно по вашему желанию; я могу ни разу не получить ни одного доната. Наличие или отсутствие доната не влияет на доступность функций. Донат не является оплатой продукта, услуги, гарантии, приоритетной поддержки или будущей работы, не разрешает коммерческое использование и не создаёт с моей стороны таких обязательств.</p>
-<h3>«Как есть»; без добровольных гарантий и обязательств по обслуживанию</h3>
-<p>Я предоставляю приложение и результаты «как есть» (AS IS) и «по мере доступности» (AS AVAILABLE). Я отказываюсь от предоставления прямо выраженных или подразумеваемых гарантий, включая товарную пригодность, пригодность для определённой цели, ненарушение прав третьих лиц, точность, надёжность и удовлетворительное качество.</p>
-<p>Я не обещаю безошибочную и непрерывную работу, совместимость с любым файлом, форматом, браузером или устройством, сохранность данных и качества либо пригодность результата для ваших целей. Я не принимаю добровольных обязательств предоставлять поддержку, индивидуальную помощь, исправления, обновления, обслуживание, восстановление совместимости или продолжать распространение. Я могу изменить или прекратить разработку и распространение.</p>
-<h3>Ваши решения и меры предосторожности</h3>
-<p>Вы самостоятельно решаете, подходит ли приложение для ваших задач, и отвечаете за свои цели, намерения, решения и действия, выбор файлов и настроек, наличие прав на обработку содержимого, а также дальнейшее использование и публикацию результатов. Я не выбираю и не одобряю ваши конкретные цели или действия и не принимаю ответственности за них.</p>
-<p>Вы отвечаете за сохранность исходных файлов, создание независимых резервных копий и проверку результатов. Перед использованием экспортированных файлов или заменой других файлов проверяйте размеры, цвета, прозрачность, качество и совместимость. Приложение не является сервисом хранения, резервного копирования, восстановления или проверки данных. Я не принимаю обязательств восстанавливать файлы или возмещать потери, вызванные вашим решением использовать приложение без резервной копии, удалить или перезаписать исходный файл либо полагаться на непроверенный результат.</p>
-<p>Вы используете приложение добровольно, на свой риск и отвечаете за собственные решения и действия. Обработка может расходовать значительные ресурсы устройства, завершаться ошибкой, давать неподходящий результат или выявлять недостатки приложения, его компонентов либо браузера.</p>
-<h3>Ограничение ответственности</h3>
-<p>Я заявляю отказ от ответственности за убытки, ущерб, требования или расходы, возникшие вследствие установки, использования, невозможности использования, получения результатов или прекращения распространения приложения либо в связи с ними. Отказ распространяется на прямые, косвенные, случайные, особые и последующие убытки; потерю или повреждение файлов и других данных; изменения качества, цветов и метаданных; упущенную выгоду и потерю возможностей; перерывы в работе; расходы на восстановление или замену — независимо от правового основания требования. В частности, отказ распространяется на последствия рисков, о которых вы были предупреждены или знали до начала использования приложения.</p>
-<h3>Прекращение использования</h3>
-<p>Использование приложения добровольно. Если вы не согласны с условиями, приложение вам не подходит или его работа вас не устраивает, вы обязаны прекратить использование и удалить приложение.</p>
-</section>
-<section id="third-party-ru">
-<h2>3. Сторонние компоненты и лицензии</h2><p><a href="https://yegorlonskiy.github.io/liquid-glass-speed-dial-privacy/glass-image-lab/Glass-Image-Lab-third-party-sources.zip">Скачать исходники HEIF-компонентов и инструкции по сборке</a>. Архив включает исходники сторонних библиотек, их лицензии и мой адаптер под LGPL. Библиотека включена в локальный пакет; её можно заменить в распакованной копии расширения.</p>
-<p>Я использую сторонние библиотеки и кодеки на условиях их лицензий. Авторство и интеллектуальные права на эти компоненты сохраняются за соответствующими авторами и правообладателями. Настоящие условия не заменяют эти лицензии и не сокращают предоставленные ими права. Содержащиеся в них отказы от гарантий и положения об ответственности действуют согласно самим лицензиям. Включение компонента не означает, что его авторы одобряют Glass Image Lab, обязуются поддерживать приложение в целом или отвечают за него.</p>
-<ul class="credits">
-<li><a href="https://github.com/facebook/react">React / React DOM</a> — Meta Platforms, Inc. и аффилированные лица; MIT.</li>
-<li><a href="https://github.com/lucide-icons/lucide">Lucide</a> — участники Lucide; ISC. Включает материалы Feather авторства Cole Bemis под MIT.</li>
-<li><a href="https://github.com/101arrowz/fflate">fflate</a> — Arjun Barrett; MIT.</li>
-<li><a href="https://github.com/mattdesl/gifenc">gifenc</a> — Matt DesLauriers; MIT.</li>
-<li><a href="https://github.com/photopea/UTIF.js">UTIF</a> — Photopea; MIT. <a href="https://github.com/nodeca/pako">pako</a> — Vitaly Puzrin и Andrei Tuputcyn; MIT.</li>
-<li><a href="https://github.com/jamsinclair/jSquash">Обёртки jSquash AVIF, JXL, WebP, Resize и OxiPNG</a> — Jamie Sinclair и участники проекта; Apache-2.0. Вложенные кодеки сохраняют собственные лицензии.</li>
-<li><a href="https://github.com/AOMediaCodec/libavif">libavif</a> — Joe Drago и участники проекта; BSD-2-Clause для основной библиотеки, отдельные условия для зависимостей. <a href="https://github.com/libjxl/libjxl">libjxl</a> — авторы проекта JPEG XL; BSD-3-Clause для основной библиотеки, отдельные условия для зависимостей.</li>
-<li>Вложенные компоненты изменения размера и PNG: OxiPNG — Joshua Holmer и участники проекта, MIT; Rust resize — PistonDevelopers и участники проекта, MIT; Magic Kernel — Serhii Tatarintsev, MIT; компонент HQX — Apache-2.0 с сохранением исходных уведомлений об авторстве.</li>
-<li><a href="https://github.com/hoppergee/heic-to/tree/v1.6.7">heic-to</a> — Hopper Gee; LGPL-3.0. <a href="https://github.com/strukturag/libheif/tree/v1.23.7">libheif</a> — Struktur AG, Dirk Farin и участники проекта; LGPL-3.0. <a href="https://github.com/strukturag/libde265/tree/v1.0.16">libde265</a> — Struktur AG, Dirk Farin, Joachim Bauch и участники проекта; LGPL-3.0. Разрешения использовать более позднюю версию лицензии, если они есть в исходных уведомлениях, сохраняются.</li>
-</ul>
-<p>Это обзор основных компонентов, не заменяющий применимые тексты лицензий и уведомления о зависимостях. См. <code>THIRD_PARTY.md</code>, каталог <code>licenses/</code> в расширении, а также <code>public/licenses/</code> и <code>vendor-sources/</code> в сопровождающем архиве исходников. Canvas и ImageDecoder предоставляет производитель браузера. Этим документом я не предоставляю дополнительных патентных прав сверх прав, фактически предоставленных соответствующими правообладателями.</p>
-</section>
-</article>
-</main>
-<footer>© 2026 Yegor Lonskiy · Glass Image Lab</footer>
+<p>Page moved. <a href="https://yegorlonskiy.github.io/glass-image-lab-privacy/#en">Privacy & Terms of Use</a></p>
+<p lang="ru">Страница переехала. <a href="https://yegorlonskiy.github.io/glass-image-lab-privacy/#ru">Конфиденциальность и условия использования</a></p>
 </body>
 </html>
