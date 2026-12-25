@@ -1,9 +1,9 @@
 <!-- Free personal project by Lonskiy Yegor. -->
-# `Liquid Glass 3D Speed Dial & Workspace`
+# `Liquid Glass Speed Dial & New Tab`
 
 Privacy & Terms of Use · Конфиденциальность и условия использования
 
-I’m **Lonskiy Yegor**, the creator of `Liquid Glass 3D Speed Dial & Workspace`. I built this free extension primarily for myself and share it for personal, non-commercial use, as is.
+I’m **Lonskiy Yegor**, the creator of `Liquid Glass Speed Dial & New Tab`. I built this free extension primarily for myself and share it for personal, non-commercial use, as is.
 
 - [Read in English](https://yegorlonskiy.github.io/liquid-glass-speed-dial-privacy/#en)
 - [Читать по-русски](https://yegorlonskiy.github.io/liquid-glass-speed-dial-privacy/#ru)
@@ -20,7 +20,7 @@ Questions or rightsholder requests: [open an issue](https://github.com/yegorlons
 
 ## По-русски
 
-Я — **Lonskiy Yegor**, создатель `Liquid Glass 3D Speed Dial & Workspace`. Я написал это бесплатное расширение прежде всего для себя и делюсь им для личного некоммерческого использования, «как есть».
+Я — **Lonskiy Yegor**, создатель `Liquid Glass Speed Dial & New Tab`. Я написал это бесплатное расширение прежде всего для себя и делюсь им для личного некоммерческого использования, «как есть».
 
 Здесь размещены политика конфиденциальности и условия использования на русском и английском. В документе описаны локальные данные, резервные копии, онлайн-функции, разрешения браузера, часы и напоминания, источники аудио и видео, сторонние лицензии и добровольная поддержка. Донаты не обязательны, не открывают платных функций и не означают покупку услуги. Полный документ имеет приоритет; этот обзор его не заменяет. Документы отдельного проекта Glass Image Lab находятся в своей папке.
 
